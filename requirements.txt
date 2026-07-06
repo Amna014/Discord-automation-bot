@@ -1,0 +1,8 @@
+discord.py==2.3.2
+fastapi==0.111.0
+uvicorn==0.29.0
+python-dotenv==1.0.1
+aiofiles==23.2.1
+audioop-lts
+gspread==6.1.2
+google-genai>=1.0.0
